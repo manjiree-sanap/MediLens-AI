@@ -1,0 +1,17 @@
+# --- UI Framework ---
+streamlit==1.39.0
+
+# --- Data Handling & Plotting ---
+pandas==2.2.2
+plotly==5.22.0
+
+# --- File & Image Processing ---
+Pillow==10.4.0
+pytesseract==0.3.10
+PyPDF2==3.0.1
+
+# --- AI & LangChain Core ---
+langchain-google-genai==2.1.12
+
+# --- Utilities ---
+python-dotenv==1.0.1
